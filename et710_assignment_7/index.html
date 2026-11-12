@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 7 by Peter</title>
+    <link rel="stylesheet" href="modal.css">
+</head>
+
+<body>
+    <h1>New York City Photo Prints</h1>
+    <p class="intro">Choose a photo print to see more details.</p>
+
+    <div class="gridbox" id="products">
+        <div class="product">
+            <h2>Statue of Liberty Print</h2>
+            <img src="images/liberty.jpg" alt="Statue of Liberty beside New York Harbor">
+            <p>A colorful New York City photo for your wall.</p>
+            <a class="btn1" id="open1" href="#md1">Open modal Link</a>
+        </div>
+
+        <div class="product">
+            <h2>Manhattan Print</h2>
+            <img src="images/manhattan.jpg" alt="A view of Manhattan in New York City">
+            <p>A city photo to brighten your study space.</p>
+            <a class="btn1" id="open2" href="#md2">Open modal Link II</a>
+        </div>
+    </div>
+
+    <div class="modal" id="md1">
+        <div class="message" role="dialog" aria-labelledby="title1">
+            <a class="close" href="#open1" aria-label="Close first modal">X</a>
+            <h2 id="title1">Statue of Liberty Print</h2>
+            <p>This photo print shows the Statue of Liberty and New York Harbor.
+                It is a great choice for a room with a New York theme.</p>
+            <img src="images/liberty.jpg" alt="Statue of Liberty beside New York Harbor">
+        </div>
+    </div>
+
+    <div class="modal" id="md2">
+        <div class="message" role="dialog" aria-labelledby="title2">
+            <a class="close" href="#open2" aria-label="Close second modal">X</a>
+            <h2 id="title2">Manhattan Print</h2>
+            <p>This photo print features Manhattan. Display it near your desk
+                or give it to someone who enjoys New York City.</p>
+            <img src="images/manhattan.jpg" alt="A view of Manhattan in New York City">
+        </div>
+    </div>
+</body>
+</html>
