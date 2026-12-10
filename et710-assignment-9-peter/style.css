@@ -1,0 +1,17 @@
+.main-title {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    letter-spacing: -1px;
+}
+
+.nav-link {
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+    color: black;
+}
+
+.menu-item {
+    font-family: Arial, sans-serif;
+    font-weight: 500;
+}
