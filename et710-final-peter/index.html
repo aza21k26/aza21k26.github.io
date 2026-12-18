@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ET710 Final Exam - Peter Oh</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <h1>ET710 Final Exam</h1>
+    <h1>Name: Peter Oh</h1>
+    <h1>Email: kyungsuk.oh46@login.cuny.edu</h1>
+    <hr>
+
+    <!-- Multiple Choice -->
+    <h1>Multiple Choice 1-12</h1>
+    <h1>1. A, D, E</h1>
+    <h1>2. A, B, C, D, H</h1>
+    <h1>3. A, B, D</h1>
+    <h1>4. C</h1>
+    <h1>5. A, B, E</h1>
+    <h1>6. C, E</h1>
+    <h1>7. B, C, E, F</h1>
+    <h1>8. B, D</h1>
+    <h1>9. A</h1>
+    <h1>10. B</h1>
+    <h1>11. A, B, D</h1>
+    <h1>12. C</h1>
+
+    <hr>
+
+    <!-- Question 13 -->
+    <div class="question" id="question13">
+        <h1>Question 13</h1>
+        <ol>
+            <li>Liquid Layout: Uses percentage widths so the layout changes with the window size.</li>
+            <li>CSS Float: Places blocks next to each other using float and percentage widths.</li>
+            <li>CSS Flexbox: Places items in a row or column and lets them wrap on small screens.</li>
+            <li>CSS Grid: Places items in rows and columns that can change with screen size.</li>
+            <li>Media Queries: Changes the layout for different screen sizes.</li>
+            <li>Bootstrap Grid: Uses rows and columns that adjust to different screen sizes.</li>
+        </ol>
+        <h3>Responsive Layout Using CSS Grid and Media Queries</h3>
+        <div class="mediaquerybox">
+            <div>Column 1</div>
+            <div>Column 2</div>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Question 14 -->
+    <div class="question" id="question14">
+        <h1>Question 14</h1>
+        <div class="nyc-banner">
+            <div class="nyc-nav">
+                <div class="nyc-left">
+                    <img src="images/nyc.jfif" alt="NYC">
+                    <button type="button">Login/Sign up</button>
+                </div>
+                <div class="nyc-right">
+                    <input type="search" placeholder="Search" aria-label="Search">
+                    <button type="button" id="menu-button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+                </div>
+            </div>
+            <div id="nyc-menu">
+                <a href="#question14">Home</a>
+                <a href="#question18">Events</a>
+            </div>
+            <div class="nyc-title">
+                <h2>New York City</h2>
+                <a href="#question18">Explore Events</a>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Question 15 -->
+    <div class="question" id="question15">
+        <h1>Question 15</h1>
+        <div class="container sports-layout">
+            <div class="row">
+                <div class="col-12 md:col-6">
+                    <img src="images/basketball.jfif" class="img-fluid sports-img" alt="Basketball">
+                </div>
+                <div class="col-12 md:col-6"></div>
+            </div>
+            <div class="row">
+                <div class="col-12 md:col-6"></div>
+                <div class="col-12 md:col-6">
+                    <img src="images/ft.jpg" class="img-fluid sports-img" alt="Soccer Ball">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Question 16 -->
+    <div class="question" id="question16">
+        <h1>Question 16</h1>
+        <div class="container animation-box">
+            <div class="moving-ball" role="img" aria-label="Animated sports balls"></div>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Question 17 -->
+    <div class="question" id="question17">
+        <h1>Question 17</h1>
+        <div class="container product-layout">
+            <div class="row g-4">
+                <div class="col-12 md:col-3">
+                    <div class="product-card">
+                        <img src="images/football.jfif" alt="Football">
+                        <h3>Product<br>1</h3>
+                        <p>Description 1</p>
+                        <p><a class="product-link">Link 1</a></p>
+                        <button type="button" class="btn-solid theme-info" data-bs-toggle="dialog" data-bs-target="#product1">
+                            Check more
+                        </button>
+                    </div>
+                </div>
+                <div class="col-12 md:col-3">
+                    <div class="product-card">
+                        <img src="images/bk.png" alt="Basketball">
+                        <h3>Product<br>2</h3>
+                        <p>Description 2</p>
+                        <p><a class="product-link">Link 2</a></p>
+                        <button type="button" class="btn-solid theme-danger" data-bs-toggle="dialog" data-bs-target="#product2">
+                            Check more
+                        </button>
+                    </div>
+                </div>
+                <div class="col-12 md:col-3">
+                    <div class="product-card">
+                        <img src="images/ft.jpg" alt="Soccer Ball">
+                        <h3>Product<br>3</h3>
+                        <p>Description 3</p>
+                        <p><a class="product-link">Link 3</a></p>
+                        <button type="button" class="btn-solid theme-info" data-bs-toggle="dialog" data-bs-target="#product3">
+                            Check more
+                        </button>
+                    </div>
+                </div>
+                <div class="col-12 md:col-3">
+                    <div class="product-card">
+                        <img src="images/tns.png" alt="Tennis Ball">
+                        <h3>Product<br>4</h3>
+                        <p>Description 4</p>
+                        <p><a class="product-link">Link 4</a></p>
+                        <button type="button" class="btn-solid theme-danger" data-bs-toggle="dialog" data-bs-target="#product4">
+                            Check more
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product dialogs -->
+    <dialog class="dialog" id="product1" aria-labelledby="product-title1">
+        <div class="dialog-header">
+            <h2 class="dialog-title" id="product-title1">BS modal window title 1</h2>
+            <button type="button" class="btn-solid theme-warning" data-bs-dismiss="dialog" aria-label="Close">X</button>
+        </div>
+        <div class="dialog-body">
+            <p>BS modal window text 1</p>
+            <img src="images/football.jfif" class="dialog-img" alt="Football">
+        </div>
+        <div class="dialog-footer">
+            This is a modal footer
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="product2" aria-labelledby="product-title2">
+        <div class="dialog-header">
+            <h2 class="dialog-title" id="product-title2">BS modal window title 2</h2>
+            <button type="button" class="btn-solid theme-warning" data-bs-dismiss="dialog" aria-label="Close">X</button>
+        </div>
+        <div class="dialog-body">
+            <p>BS modal window text 2</p>
+            <img src="images/bk.png" class="dialog-img" alt="Basketball">
+        </div>
+        <div class="dialog-footer">
+            This is a modal footer
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="product3" aria-labelledby="product-title3">
+        <div class="dialog-header">
+            <h2 class="dialog-title" id="product-title3">BS modal window title 3</h2>
+            <button type="button" class="btn-solid theme-warning" data-bs-dismiss="dialog" aria-label="Close">X</button>
+        </div>
+        <div class="dialog-body">
+            <p>BS modal window text 3</p>
+            <img src="images/ft.jpg" class="dialog-img" alt="Soccer Ball">
+        </div>
+        <div class="dialog-footer">
+            This is a modal footer
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="product4" aria-labelledby="product-title4">
+        <div class="dialog-header">
+            <h2 class="dialog-title" id="product-title4">BS modal window title 4</h2>
+            <button type="button" class="btn-solid theme-warning" data-bs-dismiss="dialog" aria-label="Close">X</button>
+        </div>
+        <div class="dialog-body">
+            <p>BS modal window text 4</p>
+            <img src="images/tns.png" class="dialog-img" alt="Tennis Ball">
+        </div>
+        <div class="dialog-footer">
+            This is a modal footer
+        </div>
+    </dialog>
+
+    <hr>
+
+    <!-- Question 18 -->
+    <div class="question" id="question18">
+        <h1>Question 18 (Bonus)</h1>
+        <div class="event-box">
+            <h3>NYC Event</h3>
+            <img src="images/nyc.jfif" alt="New York City">
+
+            <p>
+                <label class="event-label" for="reservation">
+                    Would you like to make a Pizza Night reservation?
+                </label>
+                <select id="reservation">
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </p>
+
+            <label class="event-label" for="first-name">Your Name</label>
+            <div class="event-names">
+                <input type="text" id="first-name" placeholder="First Name">
+                <input type="text" id="last-name" placeholder="Last Name" aria-label="Last name">
+            </div>
+            <p>
+                <label class="event-label" for="event-date">Choose the nearest Friday:</label>
+                <input type="date" id="event-date">
+            </p>
+            <button type="button" class="btn-solid theme-success" id="submit-event">
+                Submit
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
